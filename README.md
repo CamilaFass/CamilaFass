@@ -15,6 +15,7 @@ Full-stack web developer focused on front-end, based in Montreal, Canada.
 ## Recent projects
 - **[First Frame](https://camilafass.github.io/first-frame/):** beginner photography guides with an interactive exposure triangle.
 - **[Photo Peek](https://camilafass.github.io/photo-peek/):** see a photo's camera settings and remove its location before sharing, in 4 languages.
+- **[Golden Hour](https://camilafass.github.io/golden-hour/)**: when is the light good? Golden hour, blue hour and the sun's path for any place and date. Astro · TypeScript
 
 ## Find me
 [LinkedIn](https://www.linkedin.com/in/fassarella/)
