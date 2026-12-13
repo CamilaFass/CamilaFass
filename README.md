@@ -9,14 +9,14 @@ Full-stack web developer focused on front-end, based in Montreal, Canada.
 - **Backend:** Node.js, REST APIs
 - **Testing:** Vitest, Jest, React Testing Library
 - **Tooling:** Vite, Storybook, ESLint, Prettier, npm, monorepos
-- **Integrations:** Stripe payments, LaunchDarkly feature flags, Mixpanel analytics, Konva canvas
-- **Workflow:** Git, Bitbucket, code review, Jira
+- **Integrations:** Stripe payments, LaunchDarkly feature flags, Mixpanel analytics, webviews, Konva canvas
+- **Workflow:** Git, Bitbucket, bamboo, code review, Jira
 
 ## Recent projects
 - **[First Frame](https://camilafass.github.io/first-frame/):** beginner photography guides with an interactive exposure triangle.
 - **[Photo Peek](https://camilafass.github.io/photo-peek/):** see a photo's camera settings and remove its location before sharing, in 4 languages.
 
 ## Find me
-[LinkedIn](your-linkedin-link)
+[LinkedIn](https://www.linkedin.com/in/fassarella/)
 
 
